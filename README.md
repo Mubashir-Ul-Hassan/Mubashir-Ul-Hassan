@@ -2,7 +2,7 @@
   
 # 👋 Hey, I'm Mubashir Ul Hassan
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Data+Scientist+%7C+ML+Engineer;Generative+AI+%26+LLM+Enthusiast;Building+AI+Solutions+That+Matter)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Data+Scientist+%7C+AI+%26+Computer+Vision;Responsible+%26+Explainable+AI;AI+for+Sustainability)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/mubashir-ul-hassan/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -22,10 +22,10 @@
 ```python
 class MubashirUlHassan:
     def __init__(self):
-        self.role = "Data Scientist & AI Engineer"
-        self.focus = ["Generative AI", "LLMs", "Machine Learning"]
-        self.currently_learning = ["RAG Systems", "Fine-tuning LLMs", "Prompt Engineering"]
-        self.ask_me_about = ["Data Science", "Python", "ML", "GenAI"]
+        self.role = "AI & Computer Vision Intern @ Tracifai"
+        self.focus = ["AI Safety", "Responsible & Explainable AI", "AI Governance"]
+        self.currently_learning = ["Trustworthy AI", "Model Evaluation", "Data Governance"]
+        self.ask_me_about = ["Data Science", "Computer Vision", "RAG", "AI for Sustainability"]
         
     def get_daily_routine(self):
         return ["☕ Coffee", "💻 Code", "🤖 Train Models", "📚 Learn", "🔁 Repeat"]
@@ -35,11 +35,10 @@ class MubashirUlHassan:
 
 ## 🔥 What I'm Working On
 
-- 🤖 Building **AI-powered applications** using Large Language Models
-- 📊 Creating **interactive dashboards** for data-driven insights
-- 🧪 Experimenting with **prompt engineering** and **RAG systems**
-- 🚀 Deploying ML models on **Hugging Face Spaces**
-
+- ♻️ Computer vision for **waste detection and classification** at Tracifai
+- 🛡️ Learning **AI safety**, **responsible AI** and **AI governance**
+- 🔍 Making models more **explainable** and trustworthy
+- 🌱 Applying AI to **sustainability**
 ---
 
 ## 🛠️ Tech Stack
@@ -51,6 +50,8 @@ class MubashirUlHassan:
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO11-111F68?style=for-the-badge)
 
 ### Generative AI & LLMs
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
@@ -75,10 +76,27 @@ class MubashirUlHassan:
 | Project | Description | Tech Stack |
 |---------|-------------|------------|
 | 🐦 **[Twitter Sentiment Analyzer](https://huggingface.co/spaces/MubashirUlHassan/Twitter-Sentiment-Analyzer)** | NLP app for real-time tweet sentiment analysis | DistilBERT, Gradio, HF |
-| 📊 **[Prompt2SQL](https://huggingface.co/spaces/MubashirUlHassan/Prompt2SQL)** | Natural Language to SQL Query Conversion Using Generative AI | Gemini API, Streamlit |
-| 🦷 **[Oral-Disease-RAG-Classifier](https://huggingface.co/spaces/MubashirUlHassan/Oral-Disease-RAG-Classifier)** | Oral disease diagnosis + RAG medicine recommendations | DL, RAG, Gradio |
-
+| 📊 **[Prompt2SQL](https://huggingface.co/spaces/MubashirUlHassan/Prompt2SQL)** | Privacy-aware data querying with data governance in mind: the research version keeps data on-device, shows the generated SQL and checks it against the question. The online demo uses the Gemini API. [Benchmark dataset](https://www.kaggle.com/datasets/mubashirulhassan00/prompt2sql-benchmark-nl-to-sql-evaluation-dataset) | Research: Ollama, SQLite, Streamlit. Demo: Gemini API |
+| 🦷 **[Oral-Disease-RAG-Classifier](https://huggingface.co/spaces/MubashirUlHassan/Oral-Disease-RAG-Classifier)** | Responsible AI framework with a safety gate, Grad-CAM explanations and RAG-based clinical advisory. Accepted at SaudiCIS 2026 (AI Governance, Trust, Ethics & Digital Sovereignty track) | InceptionResNetV2, Grad-CAM, RAG, Llama, Gradio |
 </div>
+
+---
+
+## 📄 Research
+
+**First author**
+- **A Responsible AI Framework for Oral Disease Classification with RAG-Augmented Clinical Advisory**, SaudiCIS 2026 *(accepted, Best Paper Award nominee)*
+- **Prompt2SQL: Automated Data Querying and Visualization Using Local LLMs**, CV-S3 2026 *(accepted)*
+
+**Co-author**
+- **Noise-Resilient Multimodal Video RAG Enhancing Urdu Retrieval**, iCoMET 2026 *(published)*
+- **Feature-Driven Road Accident Risk Prediction Using Gradient Boosting Regression**, IJIST 2026 *(published)*
+
+---
+
+## 🏅 Kaggle
+
+**Notebooks Expert**, sharing work on data analysis, machine learning, deep learning, generative AI and RAG. [View my notebooks](https://www.kaggle.com/mubashirulhassan00)
 
 ---
 
@@ -96,13 +114,13 @@ class MubashirUlHassan:
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 2027 Goals
 
-- [ ] Master **Generative AI** and build production RAG systems
-- [ ] Contribute to **open-source AI** projects
-- [ ] Fine-tune a custom **LLM** for specific use cases
-- [ ] Get certified in **Google Cloud ML** or **AWS AI**
-- [ ] Build 5+ AI projects and deploy to production
+- [ ] Publish research in **AI safety** and **trustworthy AI**
+- [ ] Deepen my skills in **explainability** and **model evaluation**
+- [ ] Learn **AI and data governance** frameworks in practice
+- [ ] Contribute to **open-source AI safety** projects
+- [ ] Apply AI to **sustainability** problems
 
 ---
 
