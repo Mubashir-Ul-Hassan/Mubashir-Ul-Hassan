@@ -2,7 +2,7 @@
   
 # 👋 Hey, I'm Mubashir Ul Hassan
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Data+Scientist+%7C+AI+%26+Computer+Vision;Responsible+%26+Explainable+AI;AI+for+Sustainability)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Data+Scientist;AI+%26+Computer+Vision;Responsible+%26+Explainable+AI;AI+for+Sustainability)](https://git.io/typing-svg)
 
 <p>
   <a href="https://www.linkedin.com/in/mubashir-ul-hassan/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
