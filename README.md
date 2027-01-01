@@ -96,7 +96,7 @@ class MubashirUlHassan:
 
 ## 🏅 Kaggle
 
-**Notebooks Expert**, sharing work on data analysis, machine learning, deep learning, generative AI and RAG. [View my notebooks](https://www.kaggle.com/mubashirulhassan00)
+**Notebooks & Datasets Expert** | Data analysis, ML, deep learning, GenAI, RAG & responsible AI. [View my work](https://www.kaggle.com/mubashirulhassan00)
 
 ---
 
